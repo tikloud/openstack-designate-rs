@@ -1,0 +1,11 @@
+{
+  "repository": "gtema/openstack",
+  "ref": "main",
+  "commit": "15e60c49810754575cabf5f7023b4df164f459c0",
+  "source_dir": "openstack_types/data/dns",
+  "source_path": "openstack_types/data/dns/v2.1.yaml",
+  "versioned": true,
+  "sha256": "1d8b5fbb3704763621c982aec73cc05283e4b7f5ec9e0ad74d7add8ee5cb0bf9",
+  "spec_version": "2.1",
+  "title": "OpenStack DNS API"
+}
