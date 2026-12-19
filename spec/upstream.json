@@ -7,5 +7,6 @@
   "versioned": true,
   "sha256": "1d8b5fbb3704763621c982aec73cc05283e4b7f5ec9e0ad74d7add8ee5cb0bf9",
   "spec_version": "2.1",
-  "title": "OpenStack DNS API"
+  "title": "OpenStack DNS API",
+  "openstack_release": "2026.2"
 }
